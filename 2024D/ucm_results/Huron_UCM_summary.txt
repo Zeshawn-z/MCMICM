@@ -1,0 +1,26 @@
+                            Unobserved Components Results                            
+=====================================================================================
+Dep. Variable:                             y   No. Observations:                  924
+Model:                    local linear trend   Log Likelihood               -4582.212
+                   + stochastic seasonal(12)   AIC                           9172.425
+Date:                       Sun, 25 Jan 2026   BIC                           9191.683
+Time:                               19:08:35   HQIC                          9179.777
+Sample:                           01-01-1940                                         
+                                - 12-01-2016                                         
+Covariance Type:                         opg                                         
+====================================================================================
+                       coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------
+sigma2.irregular  1267.1060     42.959     29.496      0.000    1182.908    1351.304
+sigma2.level         0.0472      0.304      0.156      0.876      -0.548       0.642
+sigma2.trend      1.124e-05   1.64e-05      0.684      0.494    -2.1e-05    4.35e-05
+sigma2.seasonal    3.06e-07      0.524   5.84e-07      1.000      -1.027       1.027
+===================================================================================
+Ljung-Box (L1) (Q):                  18.20   Jarque-Bera (JB):               317.22
+Prob(Q):                              0.00   Prob(JB):                         0.00
+Heteroskedasticity (H):               1.10   Skew:                             0.75
+Prob(H) (two-sided):                  0.42   Kurtosis:                         5.48
+===================================================================================
+
+Warnings:
+[1] Covariance matrix calculated using the outer product of gradients (complex-step).
